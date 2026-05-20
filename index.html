@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshGarden - Trang Chủ</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Fresh<span>Garden</span></a>
+            <ul>
+                <li><a href="index.html" class="active">Trang Chủ</a></li>
+                <li><a href="gioithieu.html">Giới Thiệu</a></li>
+                <li><a href="sanpham.html">Sản Phẩm</a></li>
+                <li><a href="lienhe.html">Liên Hệ</a></li>
+                 <li><a href="thanhtoan.html"><i class="fas fa-credit-card"></i> Thanh Toán</a></li>
+                <li><a href="#" id="cart-icon" style="position: relative;">
+                    <i class="fas fa-shopping-basket"></i> Giỏ hàng 
+                    <span id="cart-count">0</span>
+                </a></li>
+    <!--====================================-->
+                <li><a href="thuchanh.html">Lab Thực Hành</a></li>
+    <!--====================================-->
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../images/imagesbanner2.png'); height: 70vh; background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; color: white; text-align: center; padding: 20px;">
+        <div>
+            <h1 style="font-size: 3.5rem; margin-bottom: 20px;">Nông Sản Sạch - Sức Khỏe Vàng</h1>
+            <p style="font-size: 1.2rem; margin-bottom: 30px;">Cung cấp rau củ quả hữu cơ đạt chuẩn từ nông trại đến bàn ăn gia đình.</p>
+            <a href="sanpham.html" class="btn" style="width: auto; padding: 15px 50px; background: var(--accent);">Mua Sắm Ngay</a>
+        </div>
+    </section>
+
+    <main class="container">
+        <h2 class="title-page">Dịch Vụ Của Chúng Tôi</h2>
+        <div class="product-grid">
+            <div class="card"><h3>🌿 100% Hữu Cơ</h3><p>Không thuốc trừ sâu, không chất bảo quản.</p></div>
+            <div class="card"><h3>🚚 Giao Hàng Nhanh</h3><p>Nhận hàng trong 2 giờ tại nội thành.</p></div>
+            <div class="card"><h3>💎 Giá Tận Vườn</h3><p>Tiết kiệm tối đa chi phí cho người dùng.</p></div>
+        </div>
+    </main>
+
+    <footer><p>&copy; 2026 FreshGarden - Thực phẩm sạch cho mọi nhà</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>

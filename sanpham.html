@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản Phẩm - FreshGarden</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Fresh<span>Garden</span></a>
+            <ul>
+                <li><a href="index.html">Trang Chủ</a></li>
+                <li><a href="gioithieu.html">Giới Thiệu</a></li>
+                <li><a href="sanpham.html" class="active">Sản Phẩm</a></li>
+                <li><a href="lienhe.html">Liên Hệ</a></li>
+                <li><a href="thanhtoan.html"><i class="fas fa-credit-card"></i> Thanh Toán</a></li>
+               
+                <li><a href="#" id="cart-icon" style="position: relative;">
+                    <i class="fas fa-shopping-basket"></i> Giỏ hàng 
+                    <span id="cart-count">0</span>
+                </a></li>
+                <li><a href="thuchanh.html">Lab Thực Hành</a></li>
+            
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="filter-container" style="text-align: center; margin-bottom: 30px;">
+            <button class="filter-btn active" data-filter="all">Tất cả</button>
+            <button class="filter-btn" data-filter="trai-cay">Trái Cây</button>
+            <button class="filter-btn" data-filter="rau-cu">Rau Củ</button>
+        </div>
+
+        <h2 class="title-page">Danh Mục Rau Củ Quả Tươi</h2>
+        
+        <div class="product-grid">
+            <div class="card product-card" data-category="trai-cay">
+                <img src="images/images1.png" alt="Táo xanh">
+                <h3>Táo Xanh Mỹ</h3>
+                <p class="price-text">45.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="1" data-name="Táo Xanh Mỹ" data-price="45000" data-img="images/images1.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="rau-cu">
+                <img src="images/images2.png" alt="Khoai lang">
+                <h3>Khoai Lang Mật</h3>
+                <p class="price-text">35.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="2" data-name="Khoai Lang Mật" data-price="35000" data-img="images/images2.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="rau-cu">
+                <img src="images/images3.png" alt="Khoai tây">
+                <h3>Khoai Tây Đà Lạt</h3>
+                <p class="price-text">25.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="3" data-name="Khoai Tây Đà Lạt" data-price="25000" data-img="images/images3.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="rau-cu">
+                <img src="images/images5.png" alt="Xà lách tươi">
+                <h3>Xà Lách Thủy Canh</h3>
+                <p class="price-text">15.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="4" data-name="Xà Lách Thủy Canh" data-price="15000" data-img="images/images5.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="rau-cu">
+                <img src="images/images6.png" alt="Bí đỏ hồ lô">
+                <h3>Bí Đỏ Hồ Lô</h3>
+                <p class="price-text">28.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="5" data-name="Bí Đỏ Hồ Lô" data-price="28000" data-img="images/images6.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="trai-cay">
+                <img src="images/images7.png" alt="Cam sành tươi">
+                <h3>Cam Sành Mọng Nước</h3>
+                <p class="price-text">32.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="6" data-name="Cam Sành" data-price="32000" data-img="images/images7.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="rau-cu">
+                <img src="images/images8.png" alt="Củ dền">
+                <h3>Củ Dền Hữu Cơ</h3>
+                <p class="price-text">30.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="7" data-name="Củ Dền" data-price="30000" data-img="images/images8.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="rau-cu">
+                <img src="images/images9.png" alt="Cà chua">
+                <h3>Cà Chua Chín Mọng</h3>
+                <p class="price-text">22.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="8" data-name="Cà Chua" data-price="22000" data-img="images/images9.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="rau-cu">
+                <img src="images/images10.png" alt="Củ cải trắng">
+                <h3>Củ Cải Trắng Đà Lạt</h3>
+                <p class="price-text">18.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="9" data-name="Củ Cải Trắng" data-price="18000" data-img="images/images10.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="rau-cu">
+                <img src="images/images11.png" alt="Đậu que">
+                <h3>Đậu Que Hữu Cơ</h3>
+                <p class="price-text">25.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="10" data-name="Đậu Que" data-price="25000" data-img="images/images11.png">Thêm vào giỏ</button>
+            </div>
+            <div class="card product-card" data-category="trai-cay">
+                <img src="images/imagesmanhanoi.png" alt="Mận hậu Sơn La">
+                <h3>Mận Hậu Sơn La</h3>
+                <p class="price-text">55.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="11" data-name="Mận hậu Sơn La" data-price="55000" data-img="images/imagesmanhanoi.png">Thêm vào giỏ</button>
+            </div>
+            <div class="card product-card" data-category="rau-cu">
+                <img src="images/imageskhoqua.png" alt="Khổ qua">
+                <h3>Khổ Qua Tươi</h3>
+                <p class="price-text">24.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="12" data-name="Khổ Qua Tươi" data-price="24000" data-img="images/imageskhoqua.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="trai-cay">
+                <img src="images/imagesman.png" alt="Mận An Phước">
+                <h3>Mận An Phước</h3>
+                <p class="price-text">35.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="13" data-name="Mận An Phước" data-price="35000" data-img="images/imagesman.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="trai-cay">
+                <img src="images/imageschomchom.png" alt="Chôm chôm nhãn">
+                <h3>Chôm Chôm Nhãn</h3>
+                <p class="price-text">40.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="14" data-name="Chôm Chôm Nhãn" data-price="40000" data-img="images/imageschomchom.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="rau-cu">
+                <img src="images/imagesbi.png" alt="Bí ngòi xanh">
+                <h3>Bí Ngòi Xanh</h3>
+                <p class="price-text">30.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="15" data-name="Bí Ngòi Xanh" data-price="30000" data-img="images/imagesbi.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="trai-cay">
+                <img src="images/imagessaurieng.png" alt="Sầu riêng Ri6">
+                <h3>Sầu Riêng Ri6</h3>
+                <p class="price-text">95.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="16" data-name="Sầu Riêng Ri6" data-price="95000" data-img="images/imagessaurieng.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="rau-cu">
+                <img src="images/imagesraumuong.png" alt="Rau muống">
+                <h3>Rau Muống Sạch</h3>
+                <p class="price-text">10.000đ / bó</p>
+                <button class="btn btn-add-cart" data-id="17" data-name="Rau Muống Sạch" data-price="10000" data-img="images/imagesraumuong.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="rau-cu">
+                <img src="images/imagescucai.png" alt="Cà rốt">
+                <h3>Cà Rốt Đà Lạt</h3>
+                <p class="price-text">25.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="18" data-name="Cà Rốt Đà Lạt" data-price="25000" data-img="images/imagescucai.png">Thêm vào giỏ</button>
+            </div>
+            <div class="card product-card" data-category="rau-cu">
+                <img src="images/imagesbap.png" alt="Bắp Mỹ ngọt">
+                <h3>Bắp Mỹ Ngọt</h3>
+                <p class="price-text">12.000đ / trái</p>
+                <button class="btn btn-add-cart" data-id="19" data-name="Bắp Mỹ Ngọt" data-price="12000" data-img="images/imagesbap.png">Thêm vào giỏ</button>
+            </div>
+            <div class="card product-card" data-category="rau-cu">
+                <img src="images/imagescatim.png" alt="Cà tím dài">
+                <h3>Cà Tím Dài</h3>
+                <p class="price-text">18.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="20" data-name="Cà Tím Dài" data-price="18000" data-img="images/imagescatim.png">Thêm vào giỏ</button>
+            </div>
+            <div class="card product-card" data-category="trai-cay">
+                <img src="images/imagesxoai.png" alt="Xoài Úc quả to tròn">
+                <h3>Xoài Úc Tươi</h3>
+                <p class="price-text">60.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="21" data-name="Xoài Úc Tươi" data-price="60000" data-img="images/imagesxoai.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="trai-cay">
+                <img src="images/imagesluu.png" alt="Lựu đỏ ngọt">
+                <h3>Lựu Đỏ Mọng Nước</h3>
+                <p class="price-text">50.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="22" data-name="Lựu Đỏ Mọng Nước" data-price="50000" data-img="images/imagesluu.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="trai-cay">
+                <img src="images/imagesdau.png" alt="Dâu tây Đà Lạt">
+                <h3>Dâu Tây Đà Lạt</h3>
+                <p class="price-text">120.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="23" data-name="Dâu Tây Đà Lạt" data-price="120000" data-img="images/imagesdau.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="trai-cay">
+                <img src="images/imageskiwi.png" alt="Kiwi xanh nhập khẩu">
+                <h3>Kiwi Xanh Nhập Khẩu</h3>
+                <p class="price-text">75.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="24" data-name="Kiwi Xanh Nhập Khẩu" data-price="75000" data-img="images/imageskiwi.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="trai-cay">
+                <img src="images/imagesthanhlong.png" alt="Thanh long ruột đỏ">
+                <h3>Thanh Long Ruột Đỏ</h3>
+                <p class="price-text">30.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="25" data-name="Thanh Long Ruột Đỏ" data-price="30000" data-img="images/imagesthanhlong.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="trai-cay">
+                <img src="images/imagesoi.png" alt="Ổi nữ hoàng">
+                <h3>Ổi Nữ Hoàng</h3>
+                <p class="price-text">20.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="26" data-name="Ổi Nữ Hoàng" data-price="20000" data-img="images/imagesoi.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="trai-cay">
+                <img src="images/imagesdualuoi.png" alt="Dưa lưới">
+                <h3>Dưa Lưới Huỳnh Long</h3>
+                <p class="price-text">65.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="27" data-name="Dưa Lưới Huỳnh Long" data-price="65000" data-img="images/imagesdualuoi.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="trai-cay">
+                <img src="images/imagescherry.png" alt="Cherry đỏ Mỹ">
+                <h3>Cherry Đỏ Nhập Khẩu</h3>
+                <p class="price-text">280.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="28" data-name="Cherry Đỏ Nhập Khẩu" data-price="280000" data-img="images/imagescherry.png">Thêm vào giỏ</button>
+            </div>
+            <div class="card product-card" data-category="rau-cu">
+                <img src="images/imagesbapcai.png" alt="Bắp cải xanh tươi">
+                <h3>Bắp Cải Xanh Sạch</h3>
+                <p class="price-text">20.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="50" data-name="Bắp Cải Xanh Sạch" data-price="20000" data-img="images/imagesbapcai.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="rau-cu">
+                <img src="images/imagescaingot.png" alt="Cải ngọt tươi">
+                <h3>Cải Ngọt Đà Lạt</h3>
+                <p class="price-text">15.000đ / bó</p>
+                <button class="btn btn-add-cart" data-id="45" data-name="Cải Ngọt Đà Lạt" data-price="15000" data-img="images/imagescaingot.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="rau-cu">
+                <img src="images/imagessuplo.png" alt="Súp lơ xanh">
+                <h3>Bông Cải Xanh (Súp Lơ)</h3>
+                <p class="price-text">35.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="46" data-name="Bông Cải Xanh (Súp Lơ)" data-price="35000" data-img="images/imagessuplo.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="rau-cu">
+                <img src="images/imageskhoaitim.png" alt="Khoai lang tím">
+                <h3>Khoai Lang Tím</h3>
+                <p class="price-text">28.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="47" data-name="Khoai Lang Tím" data-price="28000" data-img="images/imageskhoaitim.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="trai-cay">
+                <img src="images/imageschuoi.png" alt="Chuối già nam mỹ">
+                <h3>Chuối Già Nam Mỹ</h3>
+                <p class="price-text">25.000đ / nải</p>
+                <button class="btn btn-add-cart" data-id="48" data-name="Chuối Già Nam Mỹ" data-price="25000" data-img="images/imageschuoi.png">Thêm vào giỏ</button>
+            </div>
+
+            <div class="card product-card" data-category="trai-cay">
+                <img src="images/imagestaodo.png" alt="Táo đỏ Envy">
+                <h3>Táo Đỏ Envy Nhập Khẩu</h3>
+                <p class="price-text">79.000đ / kg</p>
+                <button class="btn btn-add-cart" data-id="49" data-name="Táo Đỏ Envy Nhập Khẩu" data-price="79000" data-img="images/imagestaodo.png">Thêm vào giỏ</button>
+            </div>
+
+        </div>
+    </main>
+
+    <div id="cart-overlay"></div>
+    <div id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Giỏ hàng của bạn</h3>
+            <button id="close-cart">&times;</button>
+        </div>
+        <div id="cart-items-container"></div>
+        <div class="cart-footer">
+            <h4>Tổng cộng: <span id="cart-total-price">0₫</span></h4>
+            <button class="btn-checkout">Thanh toán ngay</button>
+        </div>
+    </div>
+
+    <footer><p>&copy; 2026 FreshGarden - Thực phẩm sạch cho mọi nhà</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thanh Toán - FreshGarden</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .checkout-container { display: flex; gap: 30px; margin-top: 50px; }
+        .checkout-form { flex: 2; background: #fff; padding: 20px; border-radius: 8px; }
+        .order-summary { flex: 1; background: #f9f9f9; padding: 20px; border-radius: 8px; border: 1px solid #ddd; }
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; margin-bottom: 5px; }
+        .form-group input { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; }
+        .btn-confirm { background: #27ae60; color: white; width: 100%; padding: 15px; border: none; border-radius: 5px; cursor: pointer; font-size: 1.1rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav><a href="index.html" class="logo">Fresh<span>Garden</span></a></nav>
+    </header>
+
+    <main class="container checkout-container">
+        <div class="checkout-form">
+            <h3>Thông tin giao hàng</h3>
+            <div class="form-group">
+                <label>Họ và tên</label>
+                <input type="text" id="fullname" placeholder="Nguyễn Văn A">
+            </div>
+            <div class="form-group">
+                <label>Số điện thoại</label>
+                <input type="text" id="phone" placeholder="090xxxxxxx">
+            </div>
+            <div class="form-group">
+                <label>Địa chỉ nhận hàng</label>
+                <input type="text" id="address" placeholder="Số nhà, tên đường, quận/huyện...">
+            </div>
+            <button type="button" class="btn-confirm" onclick="handleCheckout()">XÁC NHẬN ĐẶT HÀNG</button>
+        </div>
+
+        <div class="order-summary">
+            <h3>Đơn hàng của bạn</h3>
+            <div id="checkout-items">
+                </div>
+            <hr>
+            <h4>Tổng cộng: <span id="checkout-total" style="color: #e67e22;">0₫</span></h4>
+        </div>
+    </main>
+
+    <script>
+        // Lấy dữ liệu giỏ hàng từ LocalStorage
+        let cart = JSON.parse(localStorage.getItem('freshGardenCart')) || [];
+        const itemsContainer = document.getElementById('checkout-items');
+        const totalDisplay = document.getElementById('checkout-total');
+
+        function renderCheckout() {
+            let total = 0;
+            itemsContainer.innerHTML = cart.map(item => {
+                total += item.price * item.quantity;
+                return `<p>${item.name} x ${item.quantity} <b>${(item.price * item.quantity).toLocaleString()}₫</b></p>`;
+            }).join('');
+            totalDisplay.innerText = total.toLocaleString() + '₫';
+        }
+
+        function handleCheckout() {
+            const name = document.getElementById('fullname').value;
+            if(!name || cart.length === 0) {
+                alert("Vui lòng điền thông tin và đảm bảo giỏ hàng không trống!");
+                return;
+            }
+            alert("Chúc mừng " + name + "! Đơn hàng của bạn đã được tiếp nhận.");
+            localStorage.removeItem('freshGardenCart'); // Xóa giỏ hàng sau khi mua
+            window.location.href = "index.html"; // Quay về trang chủ
+        }
+
+        renderCheckout();
+    </script>
+</body>
+</html>

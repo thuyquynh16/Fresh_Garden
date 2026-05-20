@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên Hệ - FreshGarden</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Fresh<span>Garden</span></a>
+            <ul>
+                <li><a href="index.html">Trang Chủ</a></li>
+                <li><a href="gioithieu.html">Giới Thiệu</a></li>
+                <li><a href="sanpham.html">Sản Phẩm</a></li>
+                <li><a href="lienhe.html" class="active">Liên Hệ</a></li>
+                <li><a href="thanhtoan.html"><i class="fas fa-credit-card"></i> Thanh Toán</a></li>
+                <li><a href="#" id="cart-icon" style="position: relative;">
+                    <i class="fas fa-shopping-basket"></i> Giỏ hàng 
+                    <span id="cart-count">0</span>
+                </a></li>
+                <li><a href="thuchanh.html">Lab Thực Hành</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2 class="title-page">Kết Nối Với Chúng Tôi</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 50px;">
+            <!-- Thông tin liên hệ -->
+            <div>
+                <h3 style="color: var(--primary); margin-bottom: 20px;">Thông tin cửa hàng</h3>
+                <p>📍 <b>Địa chỉ:</b> 123 Đường Nông Nghiệp, Quận 1, TP. HCM</p>
+                <p>📞 <b>Hotline:</b> 0123 456 789</p>
+                <p>📧 <b>Email:</b> hotro@freshgarden.com</p>
+                <p>⏰ <b>Giờ mở cửa:</b> 07:00 - 21:00 (Hằng ngày)</p>
+            </div>
+
+            <!-- Form gửi tin nhắn -->
+            <div style="background: white; padding: 30px; border-radius: 15px; border: 1px solid #ddd;">
+                <h3 style="text-align: center; margin-bottom: 20px;">Gửi yêu cầu tư vấn</h3>
+                <form id="contactForm">
+                    <input type="text" placeholder="Họ và tên" style="width: 100%; padding: 12px; margin-bottom: 15px; border-radius: 5px; border: 1px solid #ccc;">
+                    <input type="email" placeholder="Email của bạn" style="width: 100%; padding: 12px; margin-bottom: 15px; border-radius: 5px; border: 1px solid #ccc;">
+                    <textarea placeholder="Bạn cần hỗ trợ gì?" rows="4" style="width: 100%; padding: 12px; margin-bottom: 15px; border-radius: 5px; border: 1px solid #ccc;"></textarea>
+                    <button type="submit" class="btn">Gửi ngay</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer><p>&copy; 2026 FreshGarden - Nông Sản Hữu Cơ</p></footer>
+    <script src="script.js"></script>
+    <script>
+        // Xử lý nút gửi form đơn giản
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Cảm ơn bạn! FreshGarden sẽ sớm liên hệ lại.');
+        });
+    </script>
+</body>
+</html>
